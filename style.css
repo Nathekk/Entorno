@@ -1,0 +1,52 @@
+/* Fondo general */
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background: #111 url("https://picsum.photos/800/600?blur") no-repeat center/cover;
+color: white;
+font-family: Arial, sans-serif;
+flex-direction: column;
+}
+
+h1 {
+margin-bottom: 10px;
+}
+
+/* Tablero */
+#tetris {
+width: 200px;
+height: 400px;
+border: 2px solid white;
+background: rgba(0, 0, 0, 0.7);
+display: grid;
+grid-template-rows: repeat(20, 20px);
+grid-template-columns: repeat(10, 20px);
+}
+
+.cell {
+width: 20px;
+height: 20px;
+box-sizing: border-box;
+}
+
+/* Piezas con imágenes diferentes */
+.filled {
+background-size: cover;
+border: 1px solid #333;
+}
+
+/* Ejemplo de distintos colores/skins */
+.type-I { background-image: url("https://picsum.photos/20/20?random=1"); }
+.type-O { background-image: url("https://picsum.photos/20/20?random=2"); }
+.type-T { background-image: url("https://picsum.photos/20/20?random=3"); }
+.type-J { background-image: url("https://picsum.photos/20/20?random=4"); }
+.type-L { background-image: url("https://picsum.photos/20/20?random=5"); }
+.type-S { background-image: url("https://picsum.photos/20/20?random=6"); }
+.type-Z { background-image: url("https://picsum.photos/20/20?random=7"); }
+
+#score {
+margin-top: 10px;
+font-size: 20px;
+}
